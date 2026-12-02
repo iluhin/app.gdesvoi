@@ -34,7 +34,7 @@ mediante la ubicación con un solo toque.
 | 📎 | fotos, vídeos y archivos PDF directamente en los mensajes |
 | 👥 | consulta quién está conectado y quién está ausente |
 | 🤖 | un interlocutor de IA: llámalo por su nombre y «escribe» y responde |
-| 🎨 | temas claro y oscuro y varias combinaciones de colores |
+| 🎨 | temas claro y oscuro, combinaciones de colores, «Cuaderno» con letra manuscrita y «Tiempo» con el cielo de tu ciudad |
 
 Para registrarte, introduce tu nombre, correo electrónico y contraseña; un
 código enviado por correo confirma tu dirección. Si el administrador ha
@@ -51,7 +51,14 @@ activado el acceso de invitados, puedes echar un vistazo sin registrarte.
 - **Sin permisos innecesarios.** Internet y ubicación aproximada, solo mediante
   el botón «Определить город» («Detectar ciudad»). La tienda instala las
   actualizaciones.
-- **Ligera.** Unos 100 KB, sin publicidad ni rastreadores.
+- **Notificaciones de mensajes privados**, sin servicios de Google ni
+  RuStore: la aplicación busca mensajes nuevos cada 15 minutos aprox.
+- **Widgets y accesos directos.** «Личные» (privados) y «Чат города» (chat
+  de la ciudad) en la pantalla de inicio; Chat, Privados, Citas y Perfil al
+  mantener pulsado el icono.
+- **Se actualiza por partes.** La interfaz llega en componentes firmados, sin
+  reinstalar.
+- **Ligera.** Unos 170 KB, sin publicidad ni rastreadores.
 - **Requiere** Android 7.0 o posterior.
 
 Descarga el archivo [de la página de versiones](../../releases) o directamente

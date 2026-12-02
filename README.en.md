@@ -33,7 +33,7 @@ to Vladivostok. You can detect your city from your location with one tap.
 | 📎 | photos, videos, and PDFs directly in messages |
 | 👥 | see who is online and who is away |
 | 🤖 | an AI chat companion: address it by name and it “types” and replies |
-| 🎨 | light and dark themes and several color schemes |
+| 🎨 | light and dark themes, color schemes, “Notebook” with handwriting and “Weather” with your city's sky |
 
 To register, enter your name, email address, and password; a code sent by email
 confirms your address. If the administrator has enabled guest access, you can
@@ -49,7 +49,14 @@ take a look without registering.
   on the website.
 - **No unnecessary permissions.** Internet and approximate location — only via
   the “Определить город” (“Detect city”) button. The store installs updates.
-- **Lightweight.** About 100 KB, with no ads or trackers.
+- **Private message notifications** — without Google or RuStore services:
+  the app checks for new messages itself about every 15 minutes.
+- **Widgets and shortcuts.** “Личные” (“Private”) and “Чат города” (“City
+  chat”) on the home screen; Chat, Private, Dating and Profile on a long press
+  of the icon.
+- **Updates in parts.** The interface arrives as signed components without
+  reinstalling the app.
+- **Lightweight.** About 170 KB, with no ads or trackers.
 - **Requires** Android 7.0 or later.
 
 Get the file [from the releases page](../../releases) or directly
