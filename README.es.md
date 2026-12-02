@@ -34,7 +34,7 @@ mediante la ubicación con un solo toque.
 | 📎 | fotos, vídeos y archivos PDF directamente en los mensajes |
 | 👥 | consulta quién está conectado y quién está ausente |
 | 🤖 | un interlocutor de IA: llámalo por su nombre y «escribe» y responde |
-| 🎨 | temas claro y oscuro, combinaciones de colores, «Cuaderno» con letra manuscrita y «Tiempo» con el cielo de tu ciudad |
+| 🎨 | temas claro y oscuro, combinaciones de colores, «Interactivo» con gatitos y flores sorpresa y «Tiempo» con el cielo de tu ciudad |
 
 Para registrarte, introduce tu nombre, correo electrónico y contraseña; un
 código enviado por correo confirma tu dirección. Si el administrador ha

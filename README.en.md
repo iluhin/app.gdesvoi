@@ -33,7 +33,7 @@ to Vladivostok. You can detect your city from your location with one tap.
 | 📎 | photos, videos, and PDFs directly in messages |
 | 👥 | see who is online and who is away |
 | 🤖 | an AI chat companion: address it by name and it “types” and replies |
-| 🎨 | light and dark themes, color schemes, “Notebook” with handwriting and “Weather” with your city's sky |
+| 🎨 | light and dark themes, color schemes, “Interactive” with surprise kittens and flowers and “Weather” with your city's sky |
 
 To register, enter your name, email address, and password; a code sent by email
 confirms your address. If the administrator has enabled guest access, you can
